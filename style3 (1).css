@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: rgb(100, 100, 161);
+}
+
+.destaque {
+  color: rgb(29, 57, 80);
+  font-weight: bold;
+  font-style: italic;
+}
+
+.botao:hover {
+  background-color: rgb(234, 241, 234);
+  color: rgb(185, 6, 6);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* ===================================
+   DESAFIOS:
+   1. Mude a cor do h1.
+   2. Deixe o parágrafo comum em itálico.
+   3. Mude a cor do botão quando o mouse passar em cima
+      (dica: .botao:hover).
+   =================================== */
